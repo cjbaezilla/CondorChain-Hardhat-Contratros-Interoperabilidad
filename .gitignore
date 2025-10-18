@@ -1,0 +1,74 @@
+# Hardhat files
+cache
+artifacts
+node_modules
+
+# TypeChain files
+typechain
+typechain-types
+
+# Hardhat Ignition default folder for deployments against a local node
+ignition/deployments/chain-31337
+
+# solidity-coverage files
+coverage
+coverage.json
+*.coverage_artifacts
+*.coverage_cache
+*.coverage_contracts
+
+# Hardhat Gas Reporter
+gasReporterOutput.txt
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Deployment artifacts
+deployments.json
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+.cache
+
+# Build outputs
+dist
+build
+out
+
+# Test coverage
+.nyc_output
+
+# Documentation build
+docs/.vuepress/dist
+docs/.vitepress/dist
+
+# AWM Relayer
+awm-relayer/.env.relayer
+awm-relayer/awm-relayer
+awm-relayer/awm-relayer.exe
+awm-relayer/relayer.log
+awm-relayer/backups/

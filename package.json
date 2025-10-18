@@ -1,0 +1,62 @@
+{
+  "name": "condor-bridge-ictt",
+  "version": "2.0.0",
+  "description": "Multi-chain Interchain Token Transfer (ICTT) bridge connecting 4 Avalanche networks: Condor, Fuji, Dispatch, and Echo",
+  "keywords": [
+    "avalanche",
+    "ictt",
+    "bridge",
+    "teleporter",
+    "multi-chain",
+    "condor",
+    "fuji",
+    "dispatch",
+    "echo"
+  ],
+  "scripts": {
+    "deploy:teleporter": "hardhat run scripts/0_deploy_teleporter_condor.js --network condor",
+    "deploy:teleporter-fuji": "hardhat run scripts/deploy_teleporter_fuji.js",
+    "deploy:teleporter-dispatch": "hardhat run scripts/deploy_teleporter_dispatch.js",
+    "deploy:teleporter-echo": "hardhat run scripts/deploy_teleporter_echo.js",
+    "deploy:usdc": "hardhat run scripts/1_deploy_mock_usdc.js --network fuji",
+    "deploy:usdc-bridge": "hardhat run scripts/2_deploy_usdc_bridge.js",
+    "deploy:condor-bridge": "hardhat run scripts/3_deploy_condor_native_bridge.js",
+    "deploy:avax-bridge": "hardhat run scripts/4_deploy_avax_native_bridge.js",
+    "deploy:condor-wrapped": "hardhat run scripts/5_deploy_condor_wrapped_bridge.js",
+    "deploy:avax-wrapped": "hardhat run scripts/6_deploy_avax_wrapped_bridge.js",
+    "deploy:condor-dispatch": "hardhat run scripts/7_deploy_condor_dispatch_bridge.js",
+    "deploy:condor-echo": "hardhat run scripts/8_deploy_condor_echo_bridge.js",
+    "deploy:usdc-dispatch": "hardhat run scripts/9_deploy_usdc_dispatch_bridge.js",
+    "deploy:usdc-echo": "hardhat run scripts/10_deploy_usdc_echo_bridge.js",
+    "deploy:all": "hardhat run scripts/deploy_all.js",
+    "mint:usdc": "hardhat run scripts/mint_mock_usdc.js --network fuji",
+    "transfer:usdc-to-condor": "hardhat run scripts/transfer_usdc_to_condor.js",
+    "transfer:usdc-to-fuji": "hardhat run scripts/transfer_usdc_to_fuji.js",
+    "check:collateral": "hardhat run scripts/check_collateral.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-ignition": "^0.15.13",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.14",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@nomicfoundation/hardhat-verify": "^2.1.1",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "chai": "^4.5.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.26.3",
+    "hardhat-gas-reporter": "^2.3.0",
+    "solidity-coverage": "^0.8.16",
+    "typechain": "^8.3.2"
+  },
+  "dependencies": {
+    "@avalabs/subnet-evm-contracts": "^1.2.2",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@openzeppelin/contracts-upgradeable": "^5.0.2",
+    "avalanche": "^3.16.0",
+    "base-x": "^5.0.1"
+  }
+}
